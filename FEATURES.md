@@ -4,6 +4,8 @@
 
 # 📚 الدليل التفصيلي لجميع وحدات ومميزات «فارق معايا»
 
+**تطوير وتشغيل شركة [Minova Enterprise](https://minovaenterprise.com/) — [minovaenterprise.com](https://minovaenterprise.com/)**
+
 [العودة للصفحة الرئيسية (README.md)](./README.md) • [English Documentation](./EN.md)
 
 </div>

@@ -10,7 +10,7 @@
 **تطوير وتشغيل بواسطة [Minova Enterprise](https://minovaenterprise.com/)**
 
 [![Live Platform](https://img.shields.io/badge/Platform-fareqm3aya.com-f59e0b?style=for-the-badge)](https://fareqm3aya.com/)
-[![Official Website](https://img.shields.io/badge/Website-minovaenterprise.com-2563eb?style=for-the-badge)](https://minovaenterprise.com/)
+[![Minova Enterprise](https://img.shields.io/badge/Built%20by-Minova%20Enterprise-2563eb?style=for-the-badge)](https://minovaenterprise.com/)
 [![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Blazor](https://img.shields.io/badge/Blazor-Interactive%20Server-512BD4?style=for-the-badge&logo=blazor&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-EF%20Core-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
